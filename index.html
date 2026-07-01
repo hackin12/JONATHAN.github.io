@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jonathan Eduardo | Portafolio</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0b1220;
+    color: #e5e7eb;
+  }
+
+  header {
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  header h1 {
+    font-size: 36px;
+    margin: 0;
+  }
+
+  header p {
+    color: #94a3b8;
+    margin-top: 10px;
+  }
+
+  /* BOTONES REDES */
+  .links {
+    margin-top: 15px;
+  }
+
+  .links a {
+    display: inline-block;
+    margin: 5px;
+    padding: 8px 14px;
+    background: #1f2937;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+  }
+
+  .links a:hover {
+    background: #334155;
+  }
+  /* PROYECTOS */
+  .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .card {
+    background: #111827;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #1f2937;
+    transition: 0.3s;
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+  }
+
+  .card h3 {
+    margin: 0;
+    font-size: 18px;
+  }
+
+  .card p {
+    font-size: 14px;
+    color: #9ca3af;
+  }
+
+  footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 12px;
+    color: #64748b;
+  }
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <h1>Jonathan Eduardo</h1>
+  <p>Programador en aprendizaje y creador de proyectos</p>
+
+  <div class="links">
+    <a href="#">GitHub</a>
+    <a href="#">Instagram</a>
+    <a href="#">TikTok</a>
+  </div>
+</header>
+
+<section class="container">
+
+  <div class="card">
+    <h3>🤖 Bot en Python</h3>
+    <p>Automatiza tareas y aprende programación con scripts simples.</p>
+  </div>
+
+  <div class="card">
+    <h3>🌐 Página Web Personal</h3>
+    <p>Mi portafolio creado con HTML y CSS usando GitHub Pages.</p>
+  </div>
+
+  <div class="card">
+    <h3>🛠️ Herramientas</h3>
+    <p>Pequeños programas que facilitan tareas del día a día.</p>
+  </div>
+
+</section>
+
+<footer>
+  © 2026 Jonathan Eduardo | Hecho con HTML & CSS
+</footer>
+
+</body>
+</html>
